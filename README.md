@@ -75,6 +75,8 @@ Each system ran on three folds that keep speakers and videos apart. Hardware: Ka
 
 The corpus has 8,266 utterances from 60 public YouTube videos, transcribed and translated by native speakers. The creators have not given explicit permission for redistribution, so this repository contains no transcripts, translations, model outputs, or completed speaker sheets.
 
+The source videos are listed in `configs/video_sources.csv`. Links are recorded for 30 of the 60 videos (Mataraman, Ngapak, and Osing). The links for the Arekan, Muria, and Tengger videos were not recorded.
+
 An automatic audit flagged the initial speaker sheets as possibly not completed by humans before the authors confirmed them manually. Results that use these sheets, mainly H2, are exploratory. See Section VI of the paper.
 
 ## AI assistance
