@@ -1,0 +1,6 @@
+method,proximity,n_arah,spearman_r,p_exact,n_perm,p_resolution
+mbart,copy_chrf,30,-0.172,0.6236,720,0.0014
+moses,copy_chrf,30,-0.0127,0.9778,720,0.0014
+mt5,copy_chrf,30,0.2734,0.2431,720,0.0014
+nllb,copy_chrf,30,-0.2854,0.4181,720,0.0014
+qwen,copy_chrf,30,0.9479,0.0014,720,0.0014

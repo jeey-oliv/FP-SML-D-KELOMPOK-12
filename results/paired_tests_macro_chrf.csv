@@ -1,0 +1,15 @@
+method,seeds,metric,variant,is_primary_row,delta_direct_minus_pivot,ci95_low,ci95_high,ci_excludes_zero,n_dirs_direct_better,n_dirs_pivot_better,bootstrap_n,perm_p_two_sided,permutation_n,n_groups,perm_p_holm
+nllb,seed=123,chrf,all,False,8.620916,7.545601,9.200591,True,30,0,2000,0.0002,5000,48,
+nllb,seed=2026,chrf,all,False,8.691463,7.73408,9.189165,True,30,0,2000,0.0002,5000,48,
+nllb,seed=42,chrf,all,False,8.557036,7.492223,9.131233,True,30,0,2000,0.0002,5000,48,
+nllb,mean_over_seeds,chrf,all,True,8.623139,7.596077,9.172969,True,30,0,2000,0.0002,5000,48,0.001
+mbart,seed=123,chrf,all,False,11.661936,10.929888,12.225692,True,30,0,2000,0.0002,5000,48,
+mbart,seed=2026,chrf,all,False,11.61636,10.774251,12.291177,True,30,0,2000,0.0002,5000,48,
+mbart,seed=42,chrf,all,False,12.017926,11.119322,12.610677,True,30,0,2000,0.0002,5000,48,
+mbart,mean_over_seeds,chrf,all,True,11.765407,10.98307,12.331951,True,30,0,2000,0.0002,5000,48,0.001
+mt5,seed=123,chrf,all,False,10.477927,9.741243,10.956927,True,30,0,2000,0.0002,5000,48,
+mt5,seed=2026,chrf,all,False,10.494274,9.972565,11.046999,True,30,0,2000,0.0002,5000,48,
+mt5,seed=42,chrf,all,False,10.192059,9.616526,10.603994,True,30,0,2000,0.0002,5000,48,
+mt5,mean_over_seeds,chrf,all,True,10.388087,9.794958,10.825691,True,30,0,2000,0.0002,5000,48,0.001
+moses,seed=na,chrf,all,True,5.284043,4.830799,5.866261,True,30,0,2000,0.0002,5000,48,0.001
+qwen,seed=42,chrf,all,True,20.63859,19.481337,22.566446,True,30,0,2000,0.0002,5000,48,0.001

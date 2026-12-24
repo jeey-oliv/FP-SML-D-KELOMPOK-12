@@ -1,0 +1,6 @@
+method,spearman_r__copy_chrf,spearman_r__mean_lev_sim,spearman_r__prop_bentuk_sama,p_exact__copy_chrf,p_exact__mean_lev_sim,p_exact__prop_bentuk_sama
+mbart,-0.172,0.0318,-0.0087,0.6236,0.8889,0.975
+moses,-0.0127,0.0862,0.1652,0.9778,0.775,0.575
+mt5,0.2734,0.2959,0.265,0.2431,0.1986,0.2208
+nllb,-0.2854,0.1371,0.092,0.4181,0.5028,0.6083
+qwen,0.9479,0.1026,0.1126,0.0014,0.7278,0.7181

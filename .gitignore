@@ -1,0 +1,19 @@
+# Corpus text, model outputs, and speaker sheets
+dataset_master*.csv
+*.jsonl
+*.xlsx
+KUNCI_*
+
+# Secrets
+.env
+kaggle.json
+
+# Checkpoints
+*.safetensors
+*.bin
+*.pt
+checkpoints/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
