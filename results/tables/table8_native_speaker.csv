@@ -1,7 +1,0 @@
-tgt,adequacy_1_5_direct,adequacy_1_5_pivot,fluency_1_5_direct,fluency_1_5_pivot,dialect_fidelity_1_5_direct,dialect_fidelity_1_5_pivot,kappa_adequacy_1_5,kappa_dialect_fidelity_1_5,kappa_fluency_1_5,prop_makna_tersampaikan_direct,prop_makna_tersampaikan_pivot,prop_retensi_bentuk_sama_direct,prop_retensi_bentuk_sama_pivot
-ark,4.167,3.45,4.0,3.633,4.217,4.25,0.92,0.544,0.823,0.553,0.421,0.545,0.182
-mra,4.317,3.783,3.967,3.633,3.783,3.567,0.884,0.763,0.857,0.743,0.729,0.667,0.633
-mtr,4.6,3.967,4.083,3.7,3.683,3.433,0.889,0.834,0.833,0.682,0.561,0.87,0.391
-ngp,4.433,3.75,4.033,3.833,3.95,4.1,0.909,0.79,0.827,0.786,0.786,0.684,0.368
-osg,4.417,3.75,4.25,3.867,4.217,4.15,0.92,0.552,0.889,0.875,0.75,0.895,0.579
-tng,4.35,3.817,4.067,4.017,3.5,3.8,0.92,0.713,0.884,0.9,0.75,0.857,0.357
