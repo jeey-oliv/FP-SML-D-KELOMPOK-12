@@ -1,0 +1,13 @@
+{
+  "catatan_resolusi": "p-value eksak dari n! permutasi; p_resolution = nilai p terkecil yang mungkin",
+  "dialek_terverifikasi": [
+    "ark",
+    "mtr",
+    "mra",
+    "ngp",
+    "osg",
+    "tng"
+  ],
+  "min_dialects": 4,
+  "status": "eksploratif; hanya berlaku untuk dialek pada kolom 'dialects'"
+}

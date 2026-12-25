@@ -1,0 +1,11 @@
+item,value
+"Raters agree on meaning (%), kappa","95.0, 0.88"
+"Agreed on both routes; both, direct only, pivot only, neither","146; 98, 14, 1, 33"
+"Meaning conveyed, form used in target by at least one rater (direct, pivot, %)","93.2, 74.2"
+"Meaning conveyed, form not used in target by both raters (direct, pivot, %)","66.0, 65.3"
+"Kappa, dialect of 20 transcripts",-0.14 to 0.72
+"Kappa, meaning of 40 references",-0.11 to 0.59
+"Raw agreement, meaning of 40 references (%)",77.5 to 92.5
+"Kappa, dialect of 40 references",0.05 to 0.25
+"Above copy, chrF (direct, pivot, of 150)","136, 71"
+"Above copy, BLEU (direct, pivot, of 150)","138, 97"
